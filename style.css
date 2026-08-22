@@ -1,0 +1,367 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #F6F6F6;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+main {
+    height: 100vh;
+    width: 100%;
+    display: grid;
+
+    grid-template-columns: 5% 35% 20% 20% 20%;
+    grid-template-rows: 20%  48% 32%;
+
+    grid-template-areas:
+        "aside  hero port port port"
+        "aside  hero shawn shawn pro-award"
+        "aside  hero apple global global";
+}
+
+aside{
+    grid-area: aside;
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    padding-top: 180px;
+}
+aside h4{
+   
+    transform: rotate(270deg);
+}
+
+.hero {
+    background-color: #8184D0;
+    grid-area: hero;
+    margin: 24px 24px 17px 0px;
+    border-radius: 0 23px 23px 23px;   
+    position: relative;
+}
+
+
+.hero .about{
+    display: flex;
+    gap: 5px;
+    padding-bottom: 10px;
+    background-color:#F6F6F6 ;
+    padding: 0px 10px 10px 0px;
+    width: 150px;
+    clip-path: polygon(0 0, 100% 0, 75% 100%, 0% 100%);
+
+}
+.hero .about h3{
+    font-weight: 600;
+}
+.hero .about i{
+    font-size: 20px;
+}
+.hero .dbl{
+    position: relative;
+}
+.hero .white{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    height: 230px;
+    width: 230px;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin: 10px 0px 0px 175px;
+}
+.hero .purple{
+    background-color: #EFAEFF;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%; 
+}
+.hero .dbl .model{
+    position: absolute;
+    top:-20px;
+    left: 40%;
+}
+.hero .content p{
+    color: white;
+    width: 195px;
+    font-size: 60px;
+    padding-left:20px ;
+    line-height: 65px;
+    font-weight: 300;
+}
+.hero .content p span{
+    padding-left: 10px;
+    font-weight: 600;
+}
+.hero .email{
+    display: flex;
+    color: white;
+    width: 225px;
+    margin: 25px 0px 0px 25px;
+    padding-bottom: 5px;
+    align-items: center;
+    gap: 8px;
+    border-bottom:2px dashed white ;
+}
+.hero .email i{
+    font-size: 20px ;
+}
+.black-circle {
+  background: black;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  position: relative;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+.text-ring span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: white;
+  font-size: 11px;
+  transform:
+    translate(-50%, -50%)
+    rotate(calc(360deg / var(--total) * var(--index)))
+    translateY(calc(var(--radius) * -1ch))
+    rotate(calc(360deg / var(--total) * -1 * var(--index)));
+}
+
+
+
+.year {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+.hero .white-circle{
+    background-color: white;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    position: absolute;
+}
+.hero .big-circle{
+    position: absolute;
+    border-top: 2px solid black;
+    height: 135px;
+    width: 135px;
+    border-radius: 50%;
+    top: 69%;
+    left: 66%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.port{
+    grid-area: port;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-left: 20px;
+}
+.port h1{
+    font-size: 130px;
+    letter-spacing: 10px;
+}
+.port i{
+    font-size: 50px;
+    position: absolute;
+    top: 14%;
+    left: 80%;
+    font-weight: 700;
+    transform: rotate(42deg);
+    color: black;
+    font-weight: 700;
+}
+
+
+.shawn{
+    grid-area: shawn;
+    background-image: url('https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS-W4PvgQK-JUv7pg-JKLepysgy6RbLazMZ17rjIAwnWLspTBs');
+    background-size:cover;
+    border-radius: 20px;
+    margin: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.shawn i{
+    font-size:30px;
+    background-color: rgba(245, 245, 245, 0.785);
+    border-radius: 50%;
+    padding: 15px;
+    transform: translate(20%,10%);
+}
+.shawn #shawn-arrow{
+    font-size:25px;
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.772);
+    transform: rotate(40deg);
+    position: absolute;
+    bottom: 82%;
+    left: 90%;
+}
+
+.apple{
+    background-color: #585858;
+    grid-area: apple;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    border-radius: 17px;
+    margin: 15px;
+    position: relative;
+}
+.apple i{
+    font-size: 60px;
+}
+.apple h3{
+    font-weight: 300;
+}
+.apple #apple-arrow{
+    font-size:25px;
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.772);
+    transform: rotate(45deg);
+    position: absolute;
+    bottom: 82%;
+    left: 85%;
+}
+
+.pro-award{
+    grid-area: pro-award;
+    margin: 15px 69px 15px 20px;
+    border-radius: 19px;
+}
+.pro-award .project{
+background-color: #AAD9D5;
+display: flex;
+flex-direction: column;
+height: 136px;
+border-radius: 17px 17px 0px 0px;
+justify-content: center;
+align-items: center;
+position: relative;
+}
+.pro-award .project h2{
+    font-size: 35px;
+}
+.pro-award .project p{
+    font-size: 22px;
+    letter-spacing: -1px;
+    font-weight: 400;
+}
+.pro-award .project i{
+    font-size:25px;
+    background-color: transparent;
+    color: rgba(46, 45, 45, 0.79);
+    transform: rotate(45deg);
+    position: absolute;
+    bottom: 75%;
+    left: 80%;
+}
+
+.pro-award .award{
+background-color: #8F71BD;
+height: 136px;
+border-radius:  0px 0px 17px 17px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+color: white;
+position: relative;
+}
+.pro-award .award h2{
+    font-size: 35px;
+}
+.pro-award .award p{
+    font-size: 22px;
+    letter-spacing: -1px;
+    font-weight: 400;
+}
+.pro-award .award i{
+    font-size:25px;
+    background-color: transparent;
+    color: rgba(46, 45, 45, 0.79);
+    transform: rotate(45deg);
+    position: absolute;
+    bottom: 75%;
+    left: 80%;
+}
+
+.global{
+    background-color: black;
+    grid-area: global;
+    margin: 15px 69px 15px 20px;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.global .image{
+    height: 172px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    border-radius:  17px 0px 0px 17px ;
+}
+.global .global-design{
+    background-color: #FEC267;
+    height: 172px;
+    width: 53%;
+    border-radius: 17px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 53px;
+    position: relative;
+}
+.global .global-design h2{
+    font-size: 35px;
+}
+.global .global-design p{
+    font-size: 18px;
+    letter-spacing: -1px;
+    font-weight: 400;
+}
+
+.global .global-design span{
+    font-size: 22px;
+    letter-spacing: -1px;
+    font-weight: 400;
+}
+.global .global-design i{
+    font-size:25px;
+    background-color: transparent;
+    color: rgba(46, 45, 45, 0.79);
+    transform: rotate(45deg);
+    position: absolute;
+    bottom: 79%;
+    left: 85%;
+}
